@@ -1,0 +1,7 @@
+---
+description: Forma de los módulos de la API
+globs: src/modules/**
+alwaysApply: false
+---
+
+Seguí la arquitectura de `AGENTS.md` y el procedimiento de `.agents/skills/new-module/SKILL.md`. El módulo de referencia es `src/modules/hello/`.
